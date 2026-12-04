@@ -30,3 +30,5 @@ OpenFeel 优先显示 Android 已有的电量。短时探测只会向匹配的 B
 源代码按 [GPL-3.0-only](LICENSE) 提供。快速设备连接弹窗、ColorOS 电量接入和「我的设备」入口包含来自 HuaweiPods ColorOS 的改编。感谢 RosePods 和 IRDecoyFlare 提供公开协议参考。逐文件来源、作者、固定提交和构建组件许可证见 [NOTICE](NOTICE)。
 
 分发修改版时请保留版权和许可证声明，并注明修改及日期。发布 APK 时，请按 GPL 第 6 节向接收者提供该 APK 对应的完整源码与构建文件。
+
+作者了解计算机与互联网，也尊重开源社区的规则，若本项目有不合规或冒犯之处，欢迎通过 Issue 告知，也请按相关规则处理。
