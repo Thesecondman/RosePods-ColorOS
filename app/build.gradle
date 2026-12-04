@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.application' version '8.13.2'
+}
+
+android {
+    namespace 'dev.rosepods.coloros'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'dev.rosepods.coloros'
+        minSdk 34
+        targetSdk 36
+        versionCode 6
+        versionName '0.1.5'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+    def localApi = providers.gradleProperty('rosepods.apiJar').orNull
+    compileOnly(localApi == null ? 'io.github.libxposed:api:102.0.0' : files(localApi))
+    testImplementation 'junit:junit:4.13.2'
+}
